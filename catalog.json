@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "components": [
+    {
+      "id": "online-demo",
+      "repository": "surdovvadym/BatoHub-OnlineDemo",
+      "asset_template": "batohub-online-demo-{version}.zip"
+    }
+  ]
+}
